@@ -1,6 +1,6 @@
 # Add-on identity
 name: Rethink (levy08)
-version: '0.1.6-washtower.3'
+version: '0.1.6-washtower.4'
 slug: rethink
 description: Cloud-free support for LG ThinQ appliances.
 url: https://github.com/anszom/rethink
